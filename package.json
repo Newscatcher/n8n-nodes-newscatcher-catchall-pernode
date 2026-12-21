@@ -35,6 +35,7 @@
   },
   "devDependencies": {
     "@types/node": "^18.19.130",
+    "n8n-workflow": "^3.6.2",
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
@@ -49,5 +50,8 @@
     "credentials": [
       "dist/credentials/NewscatcherApi.credentials.js"
     ]
+  },
+  "overrides": {
+    "semver": "^7.8.6"
   }
 }
